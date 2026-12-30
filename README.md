@@ -1,5 +1,7 @@
 # MCP Fish Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-acedatacloud-fishmcp-a4329377/badge.svg)](https://www.tensorblock.co/mcp/servers/github-acedatacloud-fishmcp-a4329377)
+
 A Model Context Protocol (MCP) server for Fish Audio TTS (Text-to-Speech) via the AceDataCloud platform.
 Generate natural-sounding speech and explore the Fish voice model library.
 
